@@ -6,3 +6,5 @@ This is some introductory text.
 
 ## second heading
 Here is some text for the second heading.
+
+[A Different Page](https://github.com/j141061/mvp-application/wiki/A-different-page)
